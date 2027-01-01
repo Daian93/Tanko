@@ -16,6 +16,8 @@ Final Project — Autumn 2025
 [![macOS](https://img.shields.io/badge/macOS-15.6+-black?logo=apple)](https://developer.apple.com/macos/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
+Designed and built by [Diana Rammal](https://diana.codes)
+
 </div>
 
 ---
@@ -530,6 +532,7 @@ A **tvOS** version optimised for the living room:
 
 ## 👤 Author
 
-**Diana Rammal Sansón**  
+**[Diana Rammal Sansón](https://diana.codes)**  
+iOS developer and pharmacist · [diana.codes](https://diana.codes)  
 *Swift Developer Program 2025 — Apple Coding Academy*  
 Práctica Final · Autumn 2025
